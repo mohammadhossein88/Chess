@@ -16,10 +16,10 @@ public enum PieceType
 
 public enum Horizontal
 {
-    One,
-    Two,
-    Three,
-    Four,
+    One=1,
+    Two=2,
+    Three=3,
+    Four=4,
     Five,
     Six,
     Seven,
@@ -52,10 +52,10 @@ public class PiecePosition
 
 public abstract class Pieces:MonoBehaviour
 {
-    [FormerlySerializedAs("position")] [SerializeField] protected PiecePosition Pposition;
-    [SerializeField] bool _isWhite;
+    [SerializeField] protected PiecePosition Pposition;
+    public PieceSelectionView pieceSelectionView;
     [SerializeField] PieceType _pieceType;
-    protected List<PiecePosition> PosibaleMove;
+    protected List<PiecePosition> PosibaleMove = new List<PiecePosition>();
     public abstract void  PossibleMove();
 
     public void SetPosition(Horizontal x, Vertical y)
@@ -76,5 +76,22 @@ public abstract class Pieces:MonoBehaviour
 
         return false;
     }
+    public List<PiecePosition> GetPossibleMove() => PosibaleMove;
 // Test 
+   
+    public void ChangePiesPosition(Pieces selectedPieces , GameObject selectedPlace )
+    {
+        
+        var newPos= pieceSelectionView.GetPlayerSelectedPieceNewPosition();
+        var selectedPiece = pieceSelectionView.GetSelectedPiece();
+        for (int i = 0; i < 7; i++)
+        {
+            if (selectedPieces.gameObject.CompareTag(((int)_pieceType).ToString()))
+            {
+               
+            }
+        }
+
+
+    }
 }

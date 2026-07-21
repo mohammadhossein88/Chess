@@ -18,4 +18,9 @@ public class BoardSquares : MonoBehaviour
     {
         
     }
+
+    public void AcitveSqure(bool isAcitve)
+    {
+        transform.GetChild(0).gameObject.SetActive(isAcitve);
+    }
 }
