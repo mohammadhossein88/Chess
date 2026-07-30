@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1762235614250806469}
   - component: {fileID: 3428426305804430437}
   - component: {fileID: 4423977963910968297}
-  - component: {fileID: 1960123880044544790}
+  - component: {fileID: 2265651754526817951}
   m_Layer: 0
   m_Name: Plane
   m_TagString: Untagged
@@ -111,7 +111,7 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &1960123880044544790
+--- !u!114 &2265651754526817951
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -120,12 +120,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 1403728228374550376}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 156167f744df2cf4a8f1c134ad745c11, type: 3}
+  m_Script: {fileID: 11500000, guid: 9c232b9a82fb6ce45be61709f04b1e7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  horizontal: 0
-  vertical: 0
-  isWhite: 0
+  file: 0
+  rank: 0
+  isWhiteSquare: 1
+  highlightObject: {fileID: 0}
 --- !u!1 &2466541666633069447
 GameObject:
   m_ObjectHideFlags: 0

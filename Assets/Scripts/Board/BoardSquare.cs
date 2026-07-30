@@ -13,9 +13,9 @@ namespace Chess.Board
     public class BoardSquare : MonoBehaviour, IBoardSquare
     {
         [Header("Square Data")]
-        [SerializeField] private File file;
-        [SerializeField] private Rank rank;
-        [SerializeField] private bool isWhiteSquare;
+        [SerializeField] public File file;
+        [SerializeField] public Rank rank;
+        [SerializeField] public bool isWhiteSquare;
 
         [Header("Visuals")]
         [SerializeField] private GameObject highlightObject; // Child indicator for possible move

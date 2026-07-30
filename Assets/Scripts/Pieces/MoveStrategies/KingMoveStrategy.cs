@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Chess.Core.Enums;
 using Chess.Core.Interfaces;
 using Chess.Core.ValueObjects;
+using NUnit.Framework;
 
 namespace Chess.Pieces.MoveStrategies
 {
@@ -20,6 +21,7 @@ namespace Chess.Pieces.MoveStrategies
         {
             foreach (var (fd, rd) in Offsets)
             {
+                TestContext.WriteLine($"fd {fd} , rd {rd}");
                 if (from.TryOffset(fd, rd, out var target))
                 {
                     if (!board.IsOccupiedByAlly(target, color))

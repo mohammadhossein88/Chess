@@ -14,11 +14,11 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - plane
+  - Squre
   - Water
   - UI
-  - White
-  - Black
+  - Piece
+  - 
   - 
   - 
   - 

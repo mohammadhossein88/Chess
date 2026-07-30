@@ -1,3 +1,4 @@
+using Chess.Core.Enums;
 using Chess.Core.ValueObjects;
 using Chess.Core.Interfaces;
 

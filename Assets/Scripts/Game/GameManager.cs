@@ -23,7 +23,8 @@ namespace Chess.Game
     /// </summary>
     public class GameManager : MonoBehaviour, IGameStateService
     {
-        [Header("Core Systems")]
+        [Header("Core Systems")] 
+        [SerializeField] private BoardSquareSetup boardSquareSetup;
         [SerializeField] private BoardManager boardManager;
         [SerializeField] private Players.TurnManager turnManager;
         [SerializeField] private Players.PlayerManager playerManager;
@@ -43,7 +44,7 @@ namespace Chess.Game
             if (turnManager == null) turnManager = FindAnyObjectByType<Players.TurnManager>();
             if (playerManager == null) playerManager = FindAnyObjectByType<Players.PlayerManager>();
             if (selectionManager == null) selectionManager = FindAnyObjectByType<Input.SelectionManager>();
-
+            boardManager.squares = boardSquareSetup.squares;
             _validator = new ChessRulesValidator();
 
             boardManager.OnPieceMoved += OnPieceMoved;

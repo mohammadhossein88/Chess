@@ -18,10 +18,14 @@ namespace Chess.Board
     public class BoardManager : MonoBehaviour, IBoard, IPieceMover
     {
         [Header("Board Setup")]
+        [SerializeField] private GameObject whitePieceGameObject;
+        [SerializeField] private GameObject blackPieceGameObject;
         [SerializeField] private Transform boardRoot; // Was boardPeace
-        [SerializeField] private List<BoardSquare> squares = new();
-        [SerializeField] private List<Piece> whitePieces = new();
-        [SerializeField] private List<Piece> blackPieces = new();
+        [HideInInspector] public List<BoardSquare> squares = new();
+             private List<Piece> whitePieces = new();
+            private List<Piece> blackPieces = new();
+      
+        
 
         // Fast lookup dictionaries
         private Dictionary<BoardPosition, BoardSquare> _squareByPos;
@@ -32,6 +36,10 @@ namespace Chess.Board
 
         private void Awake()
         {
+            var white = whitePieceGameObject.transform.GetComponentsInChildren<Piece>();
+            var black = blackPieceGameObject.transform.GetComponentsInChildren<Piece>();
+            blackPieces = black.ToList();
+            whitePieces = white.ToList();
             InitializeBoard();
         }
 
